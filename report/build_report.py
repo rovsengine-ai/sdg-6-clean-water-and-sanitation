@@ -17,7 +17,7 @@ TEAM = [("SHIVANSHU", "1WA24CS269"), ("SHRESHTHABA GOHIL", "1WA24CS274"),
 GUIDE_UP = "Mrs. RACHNA M.S"
 GUIDE = "Mrs. Rachna M.S"
 COLAB = "https://colab.research.google.com/drive/1u3yaDCyDhLOVnEsstCd4MbtbMrJfMhqu?usp=sharing"
-GITHUB = "https://github.com/rovsengine-ai/sdg6-water-quality-analysis"
+GITHUB = "https://github.com/rovsengine-ai/sdg-6-clean-water-and-sanitation"
 
 d = docx.Document(SRC)
 body = d.element.body

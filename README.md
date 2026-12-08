@@ -2,6 +2,16 @@
 
 Data Exploration and Visualization (23CS5PCDEV) AAT project, B. M. S. College of Engineering.
 
+## Team
+| Name | USN |
+|---|---|
+| Shivanshu | 1WA24CS269 |
+| Shreshthaba Gohil | 1WA24CS274 |
+| Shreyansh Agrawal | 1WA24CS278 |
+| Syed Asgar | 1WA24CS308 |
+
+**Guide:** Mrs. Rachna M.S, Assistant Professor, Department of CSE, BMSCE
+
 Analysis of the Kaggle **Water Pollution & Disease** dataset (3,000 records × 24 columns, 10 countries, 2000–2024): clean water access, sanitation coverage, water quality and diarrhea / cholera / typhoid burden.
 
 - **Notebook:** `DEV_AAT.ipynb` ([open in Colab](https://colab.research.google.com/drive/1u3yaDCyDhLOVnEsstCd4MbtbMrJfMhqu?usp=sharing))
